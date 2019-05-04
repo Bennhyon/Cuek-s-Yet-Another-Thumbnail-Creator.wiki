@@ -6,6 +6,6 @@ in Windows CMD (you need to move to the directory where you have the mp4 files f
 
 python YATC.py *path_to_ffmpeg* [thumbnail_width] [thumbnail_height]
 
-![](https://imgur.com/EXoabXA)
+![](https://i.imgur.com/EXoabXA.png)
 
 ex: python YATC.py D:/ffmpeg/bin/ffmpeg.exe 450 450 (works with antislashes)
